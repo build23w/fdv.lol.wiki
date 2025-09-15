@@ -19,7 +19,7 @@ cd fdv.lol
 ## 📝 Step 2 — Add Your Token to ads.json
 
 Open [ads.json](https://github.com/builders-toronto/fdv.lol/blob/main/ads.json?utm_source=chatgpt.com)  
-and add your token entry in this format:
+and add your token entry in this format(ADD IT TO THE LIST):
 
 ```json
 [
